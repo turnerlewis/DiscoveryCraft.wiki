@@ -1,0 +1,75 @@
+# Classes
+
+A class determines the type of power you wish to learn and master. Once chosen, it **cannot** be changed. Classes each have specialisations which may focus on a particular **aspect** of the power.
+
+
+## Draconari
+The Draconari choose to imbue their physical form with dragon blood to enhance their power. This gives them draconic abilities, as well as the powers of the dragon aspect chosen. To become Draconari, a ritual must be performed involving the head of a slain dragon. Draconic abilities can be enhanced with dragonstone, a material that is found in the world.
+
+### Gladiator (Melee)
+The Gladiator chooses to specialise in the raw power of dragon blood and embody that energy to fight their foes. Combat involves blasts of draconic aspect energy, with lots of mobility. Gladiators sprint around the battlefield with little armour slowing them down, as this allows more energy to flow for maximum damage potential.
+
+### Dragon Knight (Tank)
+The Dragon Knight chooses to use the power of dragon blood to enhance their equipment and weapons for ultimate protection and strength. These heavily armoured knights are protected by draconic-enchanted dragonstone with each striking blow of their weapon bringing the might of the dragon aspect upon their enemies.
+
+
+## Endermage
+Some may choose to study the wonders of endermagic, for it is a mysterious energy. Endermages master the use of endermagic, by performing an arcane procedure that allows endermagic to flow through the user’s veins, where they become an Endermage. Greater perception and wisdom come from this, allowing one to witness the world in a new light.
+
+### Endermancer (Ranged)
+An Endermage may wish to focus on the manipulation of space, leading them to become an endermancer. These mages use this power to force objects upon their enemy, providing a massive amount of utility in survival situations. Endermancers are able to hover and teleport objects at their enemy until they are completely worn out.
+
+### Enderstalker (Melee)
+An Enderstalker is the name for someone who wields endermagic but prefers to be at the front of the battlefield, favouring melee combat. Due to their teleportation abilities, enderstalkers are masters of stealth and can unleash the most devastating ambush attacks on their enemies, all while dodging incoming blows with great agility. 
+
+
+## Netherron
+The fiery hellscapes of the nether hide an evil sizzling secret. Conquer the unknown and you will find that the blazing energies can be used against your foes. Once truly a netherron, one will have access to many fire-based abilities and utilities.
+
+### Flamevictor (Melee)
+A flame victor chooses to specialise in flame enhancement, and take fireproof to another level. The flame victor can make molten armor that remains soaring hot to roast any enemies that come too close. Using their molten great weapon,  and strong defense, they demolish their foes leaving behind screams of agony in the flames.
+
+### Bloodbattler (Ranged)
+The nether has a very evil side. Many of its inhabitants are abominations of flesh, bone or deformed and melted beings. This is a form of blood magic, which the blood battler chooses to use as their primary weapon. Combat consists of blood curses and flesh manipulation, hence many forbid this practice as it is considered a form of torture.
+
+### Pyromancer (Ranged)
+The manipulation of fire is a powerful form of magic. A Pyromancer studies the flame, and the result is a relentless sorcerer hurling balls of flame and raining down fire on their enemies. If massive fire damage at long range sounds appealing, the Pyromancer would be the best path to take.
+
+
+## Hydron
+A Hydron is a worshipper of the great god Hydra, and in return for the devotion to the ocean one may receive the gift of the sea. Find the secret of hydra in the great depths below. A Hydron is equipped with underwater might, allowing breathing and swift movement, including water manipulation to drown and flush enemies at will. Unleash aquatic jets tearing enemies in two, or allow the power of hydra itself to power your endeavour forth. 
+
+### Vanguard (Tank)
+The Vanguard vow upon receiving the gift of the sea to protect those who can’t protect themselves, to be the shield of the sea. The vanguard receives many enhancements to their stature, whilst using aqua magic to protect themselves and others from danger. Magical water bubbles shield the armoured warriors.
+
+### Steamweaver (Healer)
+The Steamweaver chooses to use the magic of the sea to heal the wounded. The ancient sea magic provides concentrates of mystical salt and steam to heal and replenish hurt allies. Steamweavers make use of their aquatic abilities to unleash the might of the sea upon enemies attacking allies.
+
+### Seastrider (Melee & Ranged)
+The seastrider is an ancient title describing the fighters of the sea, the army of hydra. A seastrider is a versatile combatant, making use of their enhanced strength in melee combat at one time while another sending jets of pressured water at foes. Those who choose the path of the seastrider bring the fury of the ocean upon their enemies.
+ 
+
+## Druid
+The Druids of the of the overworld must take a sacred oath to protect the world and preserve it’s nature for eternity, and receive nature’s blessing in return. Druids have access to nature and tempest energies, and may take several different paths to help achieve this goal. Plenty of utility in this class, including high mobility and environmental manipulation, and even shapeshifting. The strength of the druid comes from its surroundings, and may specialise in a particular environment for additional power.
+
+### Archdruid (Ranged)
+A Druid taking the path of the Archdruid choose to focus on nature’s energies and cast it upon their enemies as they defend the Overworld. Leaf storms, lightning bolts and sunwraths are the Archdruids tools for offence, and are a worthy opponent, especially when in their favoured environment.
+
+### Floramage (Healer)
+Floramages prefer to channel nature’s energies into restoration and rejuvination. The greatest power of nature is its ability to regrow and recover no matter the odds, and this is the philosophy of the floramage. Weaving regenerative spells and boosts to allies, the floramage can be found assisting allies with their huge healing potential.
+
+### Barkmorpher (Melee)
+A Barkmorpher is a specialised shapeshifter who uses natures energies to morph into several forms for combat. Natures energy is channelled into their Bark-polymorphing ability, giving great defensive and offensive capabilities. They can be found as a ferocious bear with solid, wooden skin, mauling and crushing those in their path, however there are several forms to focus on besides the mighty bear.
+ 
+
+## Voidsorcerer
+Voidsorcerers are a broad term used to describe those who wield the taboo magic of the void as their primary weapon against foes. Manipulating life and death itself, the void sorcerer dances around death by using life energy as its power source, absorbing it from enemies. The necromantic potential of void magic is limitless, where the only bottleneck is the life-force capacity of its wielder. Void magic is considered a dark practice, and to even attempt accessing it involves a great challenge; breaking the bedrock barrier.
+
+### Lifewielder (Melee)
+A lifewielder is a dark void-twisted warrior who absorbs the souls of its fallen foes within its weapons and equipment to enhance their martial might on the battlefield. Void magic is used to claim lives and use this energy to continue a path of destruction. The dark, armoured champion may expend the claimed souls to the void to receive enhancing boons, effects and attacks. Many consider this path foul and evil, however there have been a few in history to bring good upon the world.
+
+### Hearthdrinker (Ranged)
+The hearth drinker uses the energies of the void to siphon the life-force to enhance and sustain the weilder. From cursed arrowstorms to void explosions, the hearthdrinker is the bane of the battlefield, wielding both bow and void magic. There is no other with the sustainability as this role, yielding great mobility and agility in combat. These dark rangers consume the very life-force of their foes, allowing for great damage over time capabilities.
+
+### Necromancer (Ranged)
+The iconic necromancer calls forth to the undead to do their bidding. Life energies are channelled into dead corpses to bring upon an undead army, making this void-sorcerer unreachable in the field of combat. The art of bringing back the dead is a necromancer’s favourite pastime, where they may choose to summon many minions, or a colossal being to pour void enhancements into. Be cautious of necromancers, as their cunning extends beyond the grave.
