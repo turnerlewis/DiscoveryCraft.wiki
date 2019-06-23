@@ -1,0 +1,1 @@
+Throughout your adventures you will find mob drops, minerals, materials and many magical energies. Refer to this wiki or the in-game handbook for information on all items.
