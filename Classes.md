@@ -1,16 +1,19 @@
 # Classes
 
-A class determines the type of power you wish to learn and master. Once chosen, it **cannot** be changed. Classes each have specialisations which may focus on a particular **aspect** of the power.
+A class determines the type of power you wish to learn and master. Once chosen, it **cannot** be changed. Classes each have specialisations which may focus on a particular **aspect** of the power. Aspects may only provide the power to fill certain specialisations, so choose wisely.
 
 
 ## Draconari
 The Draconari choose to imbue their physical form with dragon blood to enhance their power. This gives them draconic abilities, as well as the powers of the dragon aspect chosen. To become Draconari, a ritual must be performed involving the head of a slain dragon. Draconic abilities can be enhanced with dragonstone, a material that is found in the world.
+**Dragon colours & aspects: Red/Black (Fire), Blue/Indigo (Lightning), Green/Grey (Earth), Yellow (Radiant), White/Cyan (Ice)**
 
 ### Gladiator (Melee)
 The Gladiator chooses to specialise in the raw power of dragon blood and embody that energy to fight their foes. Combat involves blasts of draconic aspect energy, with lots of mobility. Gladiators sprint around the battlefield with little armour slowing them down, as this allows more energy to flow for maximum damage potential.
+**Possible Aspects: Fire, Lightning, Radiant, Ice.**
 
 ### Dragon Knight (Tank)
 The Dragon Knight chooses to use the power of dragon blood to enhance their equipment and weapons for ultimate protection and strength. These heavily armoured knights are protected by draconic-enchanted dragonstone with each striking blow of their weapon bringing the might of the dragon aspect upon their enemies.
+**Possible Aspects: Earth, Ice**
 
 
 ## Endermage
