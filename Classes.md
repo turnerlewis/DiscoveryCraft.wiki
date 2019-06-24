@@ -1,8 +1,8 @@
 # Classes
 
-A class determines the type of power you wish to learn and master. Once chosen, it **cannot** be changed. Classes each have specialisations which may focus on a particular **aspect** of the power. Aspects may only provide the power to fill certain specialisations, so choose wisely.
+A class determines the type of power you wish to learn and master. Once chosen, it **cannot** be changed. Classes each have specialisations which may focus on a particular part of the power. Aspects may only provide the power to fill certain specialisations, so choose wisely.
 
-Note that each class can be customised significantly to suit your playstyle. There are different fighting styles, armours, weapons & magic that each class may use. 
+Once a class has been chosen, soon you must choose a specialisation. This will determine your fighting style and the equipment you wear. Mobility, damage, defence, enhancements, healing & utility are decided by this, so have a read before choosing. Note that each class can be **customised significantly** to suit your playstyle.
 
 ###
 
