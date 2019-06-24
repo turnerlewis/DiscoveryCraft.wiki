@@ -16,14 +16,19 @@ _Unlocks class abilities & spells._
 ## Tier 1 Milestone
 ### Requirements
 Defeat Big Boss 1 (group),
+
 Process its item drop,
+
 Absorb item using Mystical Infuser.
+
 Select a specialisation.
 
 ## Tier 2 Milestone
 ### Requirements
+
 Complete class quest (solo).
 
 ## Tier 3 Milestone
 ### Requirements
+
 ..?
