@@ -23,10 +23,22 @@ Long ago, during the formation of the End, a rift in space caught an unsuspectin
 ## Netherron Relics
 
 ### Flamevictor: Hellfury (Greatsword)
+Giant molten glowing sword.
 
-### Bloodbattler: 
+### Bloodbattler: Sapience (Off-Hand)
+Skull of a great evil bloodbattler.
+
+### Necromancer: Eternal Flame (Staff)
+Large staff with bright red flame that doesnt ever die.
 
 ## Hydron Relics
+
+### Vanguard: Torrent (Hammer & Shield)
+Hammer given from Hydra used to defeat great evil, shield crafted from scale.
+Golden Hammer and Shield.
+
+
+
 
 ## Druid Relics
 
