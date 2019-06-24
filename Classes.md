@@ -27,6 +27,8 @@ The Dragon Knight chooses to use the power of dragon blood to enhance their equi
 
 **Fighting Style: Sword & Board melee combat with Dragon Aspect magic defence & enhancement**
 
+**Armour: Heavy**
+
 ###
 
 ## Endermage
