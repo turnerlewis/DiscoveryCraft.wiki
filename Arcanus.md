@@ -1,0 +1,1 @@
+Arcanus is the power type used by all DiscoveryCraft machines. It is the purest form of magic and gives machines energy to function. 
