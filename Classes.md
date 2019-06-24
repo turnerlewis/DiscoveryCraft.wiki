@@ -2,6 +2,8 @@
 
 A class determines the type of power you wish to learn and master. Once chosen, it **cannot** be changed. Classes each have specialisations which may focus on a particular **aspect** of the power. Aspects may only provide the power to fill certain specialisations, so choose wisely.
 
+Note that each class can be customised significantly to suit your playstyle. There are different fighting styles, armours, weapons & magics that each class may use. 
+
 ###
 
 ## Draconari
@@ -10,12 +12,20 @@ The Draconari choose to imbue their physical form with dragon blood to enhance t
 **Dragon colours & aspects: Red/Black (Fire), Blue/Indigo (Lightning), Green/Grey (Earth), Yellow (Radiant), White/Cyan (Ice)**
 
 ### Gladiator (Melee)
-The Gladiator chooses to specialise in the raw power of dragon blood and embody that energy to fight their foes. Combat involves blasts of draconic aspect energy, with lots of mobility. Gladiators sprint around the battlefield with little armour slowing them down, as this allows more energy to flow for maximum damage potential.
+The Gladiator chooses to specialise in the raw power of dragon blood and embody that energy to fight their foes. Combat involves blasts of draconic aspect energy, with lots of mobility. Gladiators sprint around the battlefield with light or no armour to slow them down, as this allows more energy to flow for maximum damage potential. Armour and damage are determined by Dragon Aspect.
+
 **Possible Aspects: Fire, Lightning, Radiant, Ice.**
+
+**Fighting Style: Dual Wield or Great Weapon melee combat and Dragon Aspect magic offence/enhancement**
+
+**Armour: Light/None**
 
 ### Dragon Knight (Tank)
 The Dragon Knight chooses to use the power of dragon blood to enhance their equipment and weapons for ultimate protection and strength. These heavily armoured knights are protected by draconic-enchanted dragonstone with each striking blow of their weapon bringing the might of the dragon aspect upon their enemies.
+
 **Possible Aspects: Earth, Ice**
+
+**Fighting Style: Sword & Board melee combat with Dragon Aspect magic defence & enhancement**
 
 ###
 
@@ -25,8 +35,16 @@ Some may choose to study the wonders of endermagic, for it is a mysterious energ
 ### Endermancer (Ranged)
 An Endermage may wish to focus on the manipulation of space, leading them to become an endermancer. These mages use this power to force objects upon their enemy, providing a massive amount of utility in survival situations. Endermancers are able to hover and teleport objects at their enemy until they are completely worn out.
 
+**Fighting Style: Endermagic ranged offense, utility & enhancement**
+
+**Armour: Cloth**
+
 ### Enderstalker (Melee)
 An Enderstalker is the name for someone who wields endermagic but prefers to be at the front of the battlefield, favouring melee combat. Due to their teleportation abilities, enderstalkers are masters of stealth and can unleash the most devastating ambush attacks on their enemies, all while dodging incoming blows with great agility. 
+
+**Fighting Style: Dual Wield melee and Endermagic melee offensive, utility**
+
+**Armor Type: Light/Medium**
 
 ###
 
