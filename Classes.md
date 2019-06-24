@@ -147,3 +147,5 @@ The hearth drinker uses the energies of the void to siphon the life-force to enh
 The iconic necromancer calls forth to the undead to do their bidding. Life energies are channelled into dead corpses to bring upon an undead army, making this void-sorcerer unreachable in the field of combat. The art of bringing back the dead is a necromancer’s favourite pastime, where they may choose to summon many minions or a colossal being to pour void enhancements into. Be cautious of necromancers, as their cunning extends beyond the grave.
 
 **Void magic offense, enhancement, defense & utility**
+
+**Armour: Cloth**
