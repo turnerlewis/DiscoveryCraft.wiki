@@ -14,6 +14,12 @@ There was a time where the draconic dimension was invaded by a void horde. The h
 
 ## Endermage Relics
 
+### Endermancer: Gaze of Truth (Staff)
+This staff contains the eye of a Beholder, one of the most difficult creatures to defeat. With great magic, many endermancers banded together to form this relic to push the boundaries of endermagic for further study and power. The old arcane societies are long gone, leaving nobody left to wield the staff. The staff's location is unknown, but it is said to call out those worthy enough to wield its power.
+
+### Enderstalker: Fangs of the First (Dual Daggers)
+Long ago, during the formation of the End, a rift in space caught an unsuspecting elder dragon pulling her into the end dimension. Sealed away from her home, the ender magics pierced at her mind leaving her crazed and power hungry for endermagic. Thousands of years passed in isolation, until her power caused more rifts in the world. The other elder dragons put a stop to it by defeating her, but the power she possessed was too good to waste. Her fangs were developed into daggers by an endermage society, which possesses great cunning to any who dare claim to be worthy of them. Old ruins of this society may give clues to its location.
+
 ## Netherron Relics
 
 ## Hydron Relics
