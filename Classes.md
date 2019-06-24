@@ -117,12 +117,14 @@ Floramages prefer to channel nature’s energies into restoration and rejuvenati
 
 **Fighting Style: Nature magic enhancement, healing & utility**
 
+**Armour: Cloth**
+
 ### Barkmorpher (Melee)
 A Barkmorpher is a specialised shapeshifter who uses natures energies to morph into several forms for combat. Natures energy is channelled into their Bark-polymorphing ability, giving great defensive and offensive capabilities. They can be found as a ferocious bear with solid, wooden skin, mauling and crushing those in their path, however, there are several forms to focus on besides the mighty bear.
 
 **Fighting Style: Unarmed melee combat and nature magic enhancement & defence**
 
-**Armor: Medium**
+**Armour: Medium**
 
 ###
 
