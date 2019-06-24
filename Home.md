@@ -1,7 +1,7 @@
 
 Welcome to the DiscoveryCraft wiki!
 
-DiscoveryCraft is a mod that is aimed to encourage adventure and exploration in the Minecraft world by providing rewarding content. Features include ores, weapons, armour, tools, magic and a perk system!
+DiscoveryCraft is a mod that is aimed to encourage adventure and exploration in the Minecraft world by providing rewarding content. Features include ores, weapons, armour, tools, processing, magic, classes and a perk system!
 It is suggested that you craft the in-game guide for DiscoveryCraft so that you can see what the mod has to offer.
 
 [Getting Started](https://github.com/turnerlewis/DiscoveryCraft/wiki/Getting-Started) with the mod.
