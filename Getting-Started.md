@@ -22,4 +22,8 @@ The different types of armour are as follows;
 **Heavy** armour is huge and extremely protective against physical attacks but limits the mobility of the average user, which is ideal for damage soaking tanks.
 
 ## Tier 0
-You will need to acquire armour that has arcane capabilities for your desired power type. Dragonstone is a great example for tools & weapons as it is capable of conducting all forms of magic. It can be processed furhter
+You will need to acquire equipment that has arcane capabilities for your desired power type. Dragonstone is a great choice for tools & weapons as it is capable of conducting all forms of magic. With dragonstone tools, you have access to harvesting other arcane materials for armour & weapons. Note: Standard dragonstone tools contain raw arcane magic which can be extracted and replaced in the future with your classes power type.
+
+View your Arcane Tablet for your classes suggested arcane material and obtain a supply. This will be dangerous so make sure you are prepared to fight arcane-level mobs. Your Arcane Tablet also suggests ways of processing your material into armour & weapons. Once fully geared up, you must charge your equipment with your classes magic type. This can be done slowly by simply being in the magical aura with the equipment in your inventory.
+
+_You now have access to magic!_ Welcome to **Tier 0**. Novice spells & abilities are now available and can be used for as long as you have your equipment on your person.
