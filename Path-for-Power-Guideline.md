@@ -2,14 +2,22 @@
 
 ## Beginning your Path
 
-Acquire the power's specific enhancement station.
+Craft an Arcane Tablet
 
 ## Tier 0 Milestone
 ### Requirements; 
 
-Create arcane equipment, 
+Create arcane tools,
 
-Imbue equipment with your classes energy type.
+Start arcane processing,
+
+Create refined arcane equipment,
+
+Acquire class-specific arcane materials,
+
+Start class-specific processing,
+
+Create class-specific equipment (imbuement),
 
 _Unlocks class abilities & spells._
 
@@ -31,4 +39,4 @@ Complete class quest (solo).
 ## Tier 3 Milestone
 ### Requirements
 
-..?
+Locate artifact weapon
