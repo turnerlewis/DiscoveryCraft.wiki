@@ -1,6 +1,6 @@
 # Sources of Power
 
-Minecraft is full of different aspects and elements, many of which can grant powerful abilities to those who wish to use it. To get started with DiscoveryCraft, you will need **power**. There are several sources found across the dimensions, and you may only choose _one_ for your character class.
+Minecraft is full of different magical aspects and elements, many of which can grant powerful abilities to those who wish to use it. To get started with DiscoveryCraft, you will need **power**. There are several sources found across the dimensions, and you may only choose _one_ for your character class.
 
 ## Endermagic
 Endermagic is the source of power for endermen, silverfish, shulkers and the ender dragon itself. Nobody understands the endermagic’s origin, only that it radiates its energies into the world, sourcing from the End dimension. This can be studied further to harness this power. Allowing ender magic to flow through your veins makes you have access to several of the endermagic abilities. This will include high mobility and teleportation. Given enough study, one can master endermagic and manipulate space to their will.
