@@ -1,6 +1,12 @@
 Machines in DiscoveryCraft are powered by [Arcanus](https://github.com/turnerlewis/DiscoveryCraft/wiki/Arcanus).
 
-# List of all Machines by Tier
+# List of all Machines
+
+## Crude Machines
+
+[Crude Arcane Extractor](https://github.com/turnerlewis/DiscoveryCraft/wiki/Crude-Arcane-Extractor)
+
+
 
 ## Tier 0
 
