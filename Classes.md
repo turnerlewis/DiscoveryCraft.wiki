@@ -46,7 +46,7 @@ An Enderstalker is the given name for someone who wields endermagic but prefers 
 
 **Fighting Style: Dual Wield melee and Endermagic melee offensive, utility**
 
-**Armor Type: Light/Medium**
+**Armor Type: Light**
 
 ###
 
