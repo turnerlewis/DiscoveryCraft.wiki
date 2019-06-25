@@ -6,7 +6,7 @@ Machines in DiscoveryCraft are powered by [Arcanus](https://github.com/turnerlew
 
 [Crude Arcane Extractor](https://github.com/turnerlewis/DiscoveryCraft/wiki/Crude-Arcane-Extractor)
 
-
+[Crude Crystactury](https://github.com/turnerlewis/DiscoveryCraft/wiki/Crude-Crystactury)
 
 ## Tier 0
 
