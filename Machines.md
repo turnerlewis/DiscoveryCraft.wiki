@@ -1,3 +1,5 @@
+Machines in DiscoveryCraft are powered by Arcanus.
+
 # List of all Machines by Tier
 
 ## Tier 0
