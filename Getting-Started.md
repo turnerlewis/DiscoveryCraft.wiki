@@ -1,7 +1,7 @@
 # Getting Started with DiscoveryCraft
 
 ## Adventure and Exploration
-DiscoveryCraft is a mod about exploring the world and uncovering secrets. Before you may even start on your quest, you must first start with the basics. You will soon want to begin your path for [power](https://github.com/turnerlewis/DiscoveryCraft/wiki/Sources-of-Power). Before you can do this you must craft the Arcane Tablet and make your [class](https://github.com/turnerlewis/DiscoveryCraft/wiki/Classes) selection. This cannot be changed, for it is _soulbound_, so choose wisely.
+DiscoveryCraft is a mod about exploring the world and uncovering secrets. Before you may even start on your quest, you must first start with the basics. You will soon want to begin your path for [magical power](https://github.com/turnerlewis/DiscoveryCraft/wiki/Sources-of-Power). Before you can do this you must craft the Arcane Tablet and make your [class](https://github.com/turnerlewis/DiscoveryCraft/wiki/Classes) selection. This cannot be changed, for it is _soulbound_, so choose wisely.
 
 The tablet will show you the path you must take. There is a tier system you must progress through, where your first task is to achieve Tier 0.
 
@@ -11,7 +11,7 @@ Tier 0 is the level where one discovers and experiments with a fraction of their
 ***
 
 
-The different types of armour are as follows;
+The different types of [armour](https://github.com/turnerlewis/DiscoveryCraft/wiki/Types-of-Armour) are as follows;
 
 **Cloth** armour is _highly enchantable_, but provide tiny defence - ideal for spellweaving mages.
 
@@ -22,7 +22,7 @@ The different types of armour are as follows;
 **Heavy** armour is huge and extremely protective against physical attacks but limits the mobility of the average user, which is ideal for damage soaking tanks.
 
 ## Tier 0
-You will need to acquire equipment that has arcane capabilities for your desired power type. [Dragonstone](https://github.com/turnerlewis/DiscoveryCraft/wiki/Dragonstone) is a great choice for tools as it is capable of conducting all forms of magic essence. With dragonstone tools, you have access to harvesting other arcane materials for armour & weapons. Note: Standard dragonstone tools contain raw arcane essence which can be extracted and replaced in the future with your classes power type.
+You will need to acquire equipment that has arcane capabilities for your desired power type. [Dragonstone](https://github.com/turnerlewis/DiscoveryCraft/wiki/Dragonstone) is a great choice for tools as it is capable of conducting all forms of magic essence. With dragonstone tools, you have access to harvesting other arcane materials for armour & weapons. Note: Standard dragonstone tools contain raw arcane essence which can be [extracted](https://github.com/turnerlewis/DiscoveryCraft/wiki/Crude-Arcane-Extractor) and replaced in the future with your classes power type.
 
 View your Arcane Tablet for your classes suggested arcane material and obtain a supply. This will be dangerous so make sure you are prepared to fight arcane-level mobs. Your Arcane Tablet also suggests ways of processing your material into armour & weapons. Once fully geared up, you must charge your equipment with your classes magic type. This can be done slowly by simply being in the magical aura with the equipment in your inventory.
 
