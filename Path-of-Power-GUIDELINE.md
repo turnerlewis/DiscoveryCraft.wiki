@@ -17,7 +17,7 @@ Acquire class-specific arcane materials,
 
 Start class-specific processing,
 
-Create class-specific equipment (imbuement),
+Create class-specific equipment,
 
 _Unlocks class abilities & spells._
 
