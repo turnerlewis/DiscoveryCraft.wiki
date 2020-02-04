@@ -1,3 +1,5 @@
+# NOTICE
+## This wiki is my journal of ideas. Most of the content is not implemented.
 
 Welcome to the DiscoveryCraft wiki!
 
@@ -5,4 +7,6 @@ DiscoveryCraft is a mod that is aimed to encourage adventure and exploration in 
 It is suggested that you craft the in-game guide for DiscoveryCraft so that you can see what the mod has to offer.
 
 [Getting Started](https://github.com/turnerlewis/DiscoveryCraft/wiki/Getting-Started) with the mod.
+
+
 
