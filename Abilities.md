@@ -62,6 +62,7 @@ Here is the list of abilities available to you.
 * CONTROLLED CHAOS (Passive) Pyromancers have careful control over their spells, so they and their allies do not take damage from the effects of their own magic.
 * FIREBOLT (Charged [1s, CD 6s]) A bolt of fire is launched by the Pyromancer at an enemy causing a large amount of fire damage and sets the enemy aflame.
 * NETHER STORM (Channelled [CD 60s, L 10s]) Pyromancers can conjure a nether storm which causes chunks of searing hot netherrack to rain down on enemies, causing fire and physical damage to enemies in a large area.
+* GHAST BALL (Charged [4s, CD 120s]) An explosive ghast ball may be summoned by a Pyromancer and launched at enemies, causing a large area of effect. Enemies that are hit take fire damage and some knockback.
 
 
 # Hyrdron
