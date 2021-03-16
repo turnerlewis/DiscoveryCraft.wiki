@@ -1,7 +1,7 @@
 # Getting Started with DiscoveryCraft
 
 ## Adventure and Exploration
-DiscoveryCraft is a mod about exploring the world and uncovering secrets. Before you may even start on your quest, you must first start with the basics. You will soon want to begin your path for [magical power](https://github.com/turnerlewis/DiscoveryCraft/wiki/Sources-of-Power). Before you can do this you must craft the Arcane Tablet and make your [class](https://github.com/turnerlewis/DiscoveryCraft/wiki/Classes) selection. This cannot be changed, for it is _soulbound_, so choose wisely. Your class information will inform you of the armour & weapon types you should craft.
+DiscoveryCraft is a mod about exploring the world and uncovering secrets. Before you may even start on your quest, you must first start with the basics. You will soon want to begin your path for [magical power](https://github.com/turnerlewis/DiscoveryCraft/wiki/Sources-of-Power). Before you can do this you must craft the Arcane Tablet and make your [class](https://github.com/turnerlewis/DiscoveryCraft/wiki/Classes) selection. This cannot be changed, for it is _soulbound_, so choose wisely. Your class information will inform you of the armour & weapon types you should craft. Each class also has a unique set of [abilities](https://github.com/turnerlewis/DiscoveryCraft/wiki/Abilities).
 
 The tablet will show you the [path](https://github.com/turnerlewis/DiscoveryCraft/wiki/Path-of-Power) you must take. There is a tier system you must progress through, where your first task is to achieve Tier 0.
 
