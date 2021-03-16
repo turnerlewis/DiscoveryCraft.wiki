@@ -43,8 +43,9 @@ Here is the list of abilities available to you.
 
 # Netherron
 * NETHERRON MUTUALITY (Passive) Ghasts, Blazes, Magma Cubes do not attack Netherron in any circumstance.
-* BLAZING TOUCH (Instant [CD 3s]) Any Netherron can charge their hands with heat to set objects and entities aflame, at will.
+* IGNITE (Instant [CD 3s]) Any Netherron can charge their hands with heat to set objects and entities aflame, at will.
 * ETERNAL FUEL (Charged [4s, CD 300s, L 300s]) The power of flame may be extended to heat-using machines such as furnaces, costing hunger.
+* BLAZE MISSILE (Instant [CD 5s]) Small projectiles of blazing flame are launched at enemies by a Netherron, dealing fire damage.
 
 ## Flamevictor
 * FIREPROOF (Passive) Flamevictors cannot be set aflame, and have resistance to fire damage.
