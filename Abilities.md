@@ -66,4 +66,22 @@ Here is the list of abilities available to you.
 * GHAST BALL (Charged [4s, CD 120s]) An explosive ghast ball may be summoned by a Pyromancer and launched at enemies, causing a large area of effect. Enemies that are hit take fire damage and some knockback.
 
 
-# Hyrdron
+# Hydron
+* HYDRON MUTUALITY (Passive) Underwater mobs such as Guardians do not attack Hydron in any circumstance.
+* GIFT OF THE SEA (Passive) All Hydron have underwater breathing and increased movement speed when underwater. Water does not slow them down.
+* AQUATIC JET (Instant [CD 5s]) Hydron may produce an aquatic jet, tearing into enemies. They take physical damage and are soaked.
+* CONJURE WATER (Charged [3s, CD 10s]) Hydrons can conjure water, placing a water source block or filling a block such as a cauldron with water.
+
+## Vanguard
+* AQUABUBBLE (Passive) Every attack blocked by a Vanguard's shield fuels the aquatic might of the aqua bubble, granting a magical damage shield temporary HP. While the shield is active the Vanguard gains resistance to fire damage.
+* HYDRA BLESSING (Instant [CD 120s, L 20s]) A vanguard may call on the blessing of Hydra to gain physical armour and resistance to necrotic, void and ender damage for some time.
+* SPLASH (Instant [CD 20s]) The Vanguard may splash all nearby enemies with great force, knocking them back and taunting them. Any undead affected take extra Radiant damage.
+
+## Steamweaver
+* HEALING MISTS (Passive) When the Steamweaver targets an ally with Aquatic Jet, they are healed for the same amount.
+* SALTING (Charged [3s, CD 20s, L 20s]) A Steamweaver can mark an ally with mystical healing salts of the sea. The salted target receives double healing from Steamweaver healing spells, and regenerate health from hunger twice as fast.
+* RESSURECTION (Charged [10s, CD 600s]) Steamweavers can resurrect fallen allies, but the casting may be interrupted by any damage. Resurrected allies are brought back with half health and hunger.
+
+## Seastrider
+* SEEKING JET (Passive) The Aquatic Jet ability is enhanced for a Seastrider such that the projectile homes in towards enemies.
+* 
