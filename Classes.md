@@ -177,7 +177,7 @@ The mindflayer endures extensive and torturous psychological marathons to retain
 One who calls themself a witherlock is no true one, as they are hunted and banished from society for the taboo nature necromancy associated with wither. While some are evil wishing to bring death to all, others are curious and brave enough to explore beyond the limits. Witherlocks explore death and decay in its fullest, using their necrotic magic to destroy the life of their enemies. Masters of life and death, they are a terrifying foe on the battlefield.
 
 ## Skullriser (Ranged)
-A skullriser is a witherlock who chooses to focus on summoning and controlling undead. 
+A skullriser is a witherlock who chooses to focus on summoning and controlling undead. Dark necrotic energies can be directed at corpses to animate it with wither magic, imitating a foul mimicry of life. Skullrisers can enhance their army of undead on the battlefield to fight harder and stronger, and can even heal them using necrotic damage. While primarily masters of undeath, skullrisers can also bring back fallen allies at cost, as death must always pay for life.
 
 **Fighting Style: Necrotic magic offense, support & Utility**
 
