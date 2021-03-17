@@ -128,34 +128,6 @@ A Barkmorpher is a specialised shapeshifter who uses natures energies to morph i
 
 ###
 
-## Voidsorcerer
-Voidsorcerers are a broad term used to describe those who wield the taboo magic of the void as their primary weapon against foes. Manipulating life and death itself, the void sorcerer dances around death by using life energy as its power source, absorbing it from enemies. The necromantic potential of void magic is limitless, where the only bottleneck is the life-force capacity of its wielder. Void magic is considered a dark practice, and to even attempt accessing it involves a great challenge; breaking the bedrock barrier.
-
-### Lifewielder (Melee)
-A Lifewielder is a dark void-twisted warrior who absorbs the souls of its fallen foes within its weapons and equipment to enhance their martial might on the battlefield. Void magic is used to claim lives and use this energy to continue a path of destruction. The dark, armoured champion may expend the claimed souls to the void to receive enhancing boons, effects and attacks. Many consider this path foul and evil, however, there have been a few in history to bring good upon the world.
-
-**Dual Wield/Greatweapon melee and Void magic enhancement**
-
-**Armour: Heavy**
-
-### Hearthdrinker (Ranged)
-The hearth drinker uses the energies of the void to siphon the life-force to enhance and sustain the wielder. From cursed arrow storms to void explosions, the Hearthdrinker is the bane of the battlefield, wielding both bow and void magic. There is no other with sustainability like this role, yielding great mobility and agility in combat. These dark rangers consume the very life-force of their foes, allowing for great damage over time capabilities.
-
-**Ranged weapon and Voidmagic offence & enhancement**
-
-**Armour: Light**
-
-### Necromancer (Ranged)
-The iconic necromancer calls forth to the undead to do their bidding. Life energies are channelled into dead corpses to bring upon an undead army, making this void-sorcerer unreachable in the field of combat. The art of bringing back the dead is a necromancer’s favourite pastime, where they may choose to summon many minions or a colossal being to pour void enhancements into. Be cautious of necromancers, as their cunning extends beyond the grave.
-
-**Fighting Style: Void magic offense, enhancement, defense & utility**
-
-**Armour: Cloth**
-
-###
-
-# _BRAINSTORMING / SPECULATIVE_
-
 ## Feysage
 Feysages are those that are granted the unique gift of Feymagic from the Feyrealm, usually through the appeal of a king or deity. Many who try to contact the Feyrealm have had their memories wiped by undiscovered magic of a powerful nature. Only the most intelligent beings may be deemed worthy. They wield fey nature magic, and have expert illusion spells. They also master the art of raw arcane manipulation which is usually considered too difficult due to its chaotic nature.
 
