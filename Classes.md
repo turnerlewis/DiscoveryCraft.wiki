@@ -151,3 +151,24 @@ The iconic necromancer calls forth to the undead to do their bidding. Life energ
 **Void magic offense, enhancement, defense & utility**
 
 **Armour: Cloth**
+
+###
+
+# _BRAINSTORMING / SPECULATIVE_
+
+## Feysage
+Feysages are
+
+### Fey Ranger (Ranged)
+A Fey Ranger
+
+**Ranged weapon and fey magic enhancement & utility**
+
+**Armour: Light**
+
+### Archfey (Ranged)
+The archfey
+
+**Voidmagic offence, defense & utility**
+
+**Armour: Cloth**
