@@ -176,21 +176,21 @@ The mindflayer endures extensive and torturous psychological marathons to retain
 # Witherlock
 One who calls themself a witherlock is no true one, as they are hunted and banished from society for the taboo nature necromancy associated with wither. While some are evil wishing to bring death to all, others are curious and brave enough to explore beyond the limits. Witherlocks explore death and decay in its fullest, using their necrotic magic to destroy the life of their enemies. Masters of life and death, they are a terrifying foe on the battlefield.
 
-## Skullriser
+## Skullriser (Ranged)
 A skullriser is a witherlock who chooses to focus on summoning and controlling undead. 
 
 **Fighting Style: Necrotic magic offense, support & Utility**
 
 **Armour: Cloth**
 
-## Deathbringer
+## Deathbringer (Melee/Tank)
 Also known as Warriors of Death, or Plague knights, Deathbringers use necromancy to empower their melee combat. Using enhanced weaponry to siphon the life and soul out of an enemy is one tactic employed by this specialisation. Souls can be collected and unleashed in powerful strikes. Deathbringers have uncanny access to wither Defense, conjuring bone shields to withstand physical blows and absorbing the vitality of enemies, but may instead focus on necromantic offense.
 
 **Fighting Style: Sword and Board or Great Weapon melee and necrotic Defense & enhancement**
 
 **Armour: Medium/Heavy**
 
-## Witchhunter
+## Witchhunter (Melee/Ranged)
 The witchhunter employs forbidden voodoo and witch-like tactics in combat. They fight dirty, and have no mercy. The goal of a witch Hunter is to do as much damage as possible to the life of the enemy. This is seen through various poisons applied to weapons with cunning dexterity. Their arrows are conjured through necromancy, applying withering effects to their targets. They fear no method to hunt, willing to engage in death rituals and voodoo curses that alter their physical self.
 
 **Fighting Style: Ranged Weapon and Dual Wield Melee Combat, Necrotic enhancement & offense**
