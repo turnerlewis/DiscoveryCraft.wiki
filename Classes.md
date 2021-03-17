@@ -157,18 +157,18 @@ The iconic necromancer calls forth to the undead to do their bidding. Life energ
 # _BRAINSTORMING / SPECULATIVE_
 
 ## Feysage
-Feysages are
+Feysages are those that are granted the unique gift of Feymagic from the Feyrealm, usually through the appeal of a king or deity. Many who try to contact the Feyrealm have had their memories wiped by undiscovered magic of a powerful nature. Only the most intelligent beings may be deemed worthy. They wield fey nature magic, and have expert illusion spells. They also master the art of raw arcane manipulation which is usually considered too difficult due to its chaotic nature.
 
 ### Fey Ranger (Ranged)
-A Fey Ranger
+Fey rangers are expert trackers and survivalists in nature, who use feymagic to enhance their senses. They apply spells to their arrows for unique effects and can dash invisibly. A combination of great intellect and agility is mandatory. They possess knowledge of wildlife and plants beyond the overworld alone, granted by their Feymagic patron. 
 
 **Ranged weapon and fey magic enhancement & utility**
 
 **Armour: Light**
 
 ### Archfey (Ranged)
-The archfey
+The Archfey sources their magical power from the Feyrealm where they grasp immense expertise as a spell caster. They are masters of illusion and the arcane. Fey magic is used to damage and restrain the enemies in combat.
 
-**Voidmagic offence, defense & utility**
+**Feymagic Offense, Utility & Support**
 
 **Armour: Cloth**
