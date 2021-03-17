@@ -40,3 +40,8 @@ Complete class quest (solo).
 ### Requirements
 
 Locate artifact weapon
+
+## Tier 4 Milestone
+### Requirements
+
+Get class mount
