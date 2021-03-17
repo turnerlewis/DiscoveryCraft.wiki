@@ -1,20 +1,18 @@
 # Path
 Each class has its own path for power. Here is each path for every class.
 
-**Draconari** take the [Draconic Path](https://github.com/turnerlewis/DiscoveryCraft/wiki/Draconic-Path)
+**Draconari** take the [Dragon Path](https://github.com/turnerlewis/DiscoveryCraft/wiki/Dragon-Path)
 
 **Endermages** take the [Ender Path](https://github.com/turnerlewis/DiscoveryCraft/wiki/Ender-Path)
 
 **Netherron** take the [Nether Path](https://github.com/turnerlewis/DiscoveryCraft/wiki/Nether-Path)
 
-**Hydron** take the [Hydra Path](https://github.com/turnerlewis/DiscoveryCraft/wiki/Hydra-Path)
+**Hydron** take the [Blessed Path](https://github.com/turnerlewis/DiscoveryCraft/wiki/Blessed-Path)
 
 **Druids** take the [Nature Path](https://github.com/turnerlewis/DiscoveryCraft/wiki/Nature-Path)
 
-**Voidsorcerers** take the [Void Path](https://github.com/turnerlewis/DiscoveryCraft/wiki/Void-Path)
-
-_Speculating / Brainstorming:_
-
 **Feysages** take the [Fey Path](https://github.com/turnerlewis/DiscoveryCraft/wiki/Fey-Path)
 
-**Witherknight** take the [](https://github.com/turnerlewis/DiscoveryCraft/wiki/Wither-Path)
+**Voidsorcerers** take the [Void Path](https://github.com/turnerlewis/DiscoveryCraft/wiki/Void-Path)
+
+**Witherknight** take the [Necrotic Path](https://github.com/turnerlewis/DiscoveryCraft/wiki/Necrotic-Path)
