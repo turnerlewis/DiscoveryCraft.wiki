@@ -2,11 +2,11 @@ DiscoveryCraft overhauls the combat system of minecraft, meaning swords are not 
 
 Note that once Tier 3 has been reached, your specialisations weapon type will be determined by the relic type wielded.
 
-**Great** weapons require both hands of the user (and both slots), removing the option for the use of another weapon.
+**Great** weapons require both hands of the user (main hand slot), removing the option for the use of another weapon (off hand slot).
 
 **Standard** weapons require one hand and can be used in the main or off-hand slot.
 
-**Off-Hand** weapons may only be used in the off-hand slot.
+**Off-Hand** weapons may only be used in the off-hand slot, such as shields.
 
 
 
@@ -14,7 +14,7 @@ Note that once Tier 3 has been reached, your specialisations weapon type will be
 
 ## Mace
 
-Maces are slow but hit with high knockback and damage. (Great, Standard)
+Maces are slow but hit with good knockback and damage. (Great, Standard)
 
 ## Sword
 
@@ -26,36 +26,36 @@ Daggers are very swift and nimble weapons, with low damage per hit, low range an
 
 ## Shield
 
-Shields are very protective and add significant defence. (Off-Hand)
+Shields are very protective and add significant physical defence. (Off-Hand)
 
 ## Polearm
 
-Polearms are very fast stabbing weapons, which hit for moderate damage, with little knockback but a great range. (Great)
+Polearms are fast stabbing weapons that hit for moderate damage, with little knockback but at a far melee range. (Great, Standard)
 
 # Ranged Weapons
 
 ## Crossbow
 
-Crossbows are slow reloading weapons, hitting high damage and knockback. (Great)
+Crossbows are slower reloading weapons, hitting high damage and knockback. (Great)
 
 ## Bow
 
-Bows are a balanced ranged weapon with both moderate speed and damage. (Great)
+Bows are a balanced ranged weapon with both moderate speed, damage and less knockback. (Great)
 
 ## Thrown
 
-Thrown weapons are very rapid, and hit for low damage, with no knockback. (Standard)
+Thrown weapons are very fast, and hit for low damage, with little knockback. (Standard)
 
 # Magic Weapons
 
 ## Stave
 
-Staves are slow, hit for low melee damage and high knockback, with great reach. Staves offer higher magic offensive enhancement and long range. (Great)
+Staves are slow, hit for low melee damage and high knockback, with great reach. Many staves offer magic offence at long-range. (Great)
 
 ## Wand
 
-Wands are fast, and offer moderate magic offensive enhancement. (Standard)
+Wands are small and fast, offering moderate magic offensive enhancement at a shorter range. (Standard)
 
 ## Talisman
 
-Talismans are off-hand equipment that offer various specialised magical enhancements, and high magic defense. (Off-Hand)
+Talismans are off-hand items that offer various specialised magical enhancements, and often high magic defence. (Off-Hand)
