@@ -147,24 +147,24 @@ The Archfey sources their magical power from the Feyrealm where they grasp immen
 
 ###
 
-# Voidsorcerer
+## Voidsorcerer
 Voidsorcerers are a broad term used to describe those who wield the alien magic of the void as their primary weapon against foes. Little to no knowledge exists of what lies in the void. Beyond the bedrock barrier lies a thriving source of void energy waiting to be harvested, however be wary, as what lies beyond may also desire entry to the overworld... The power of void is dark and full of shadow, draining light and happiness from ones soul. This class focuses on voidmagic mastery and otherworldly understanding. In combat they may take a shadowform, enhancing their abilities but leaving them susceptible to madness.
 
-## Shadowlord (Ranged)
+### Shadowlord (Ranged)
 A shadowlord is one who accepts the nature of the void into their very soul, learning to tame and control it within themselves. Such mastery requires the highest discipline, but rewards great power. Shadowlords bring darkness to the battlefield, draining hope from their enemies and blasting them with shadow spells. They can also perform metamorphosis, transforming into an enhanced shadowform capable of mass destruction.
 
 **Fighting Style: Voidmagic Offense, Defence & Enhancement**
 
 **Armour: Cloth**
 
-## Abberant (Tank)
+### Abberant (Tank)
 Abberants are capable warriors of void with mastery over the beings below bedrock. They are incredibly strong, with an army of minions ready to strike. Through alien flesh and immense meat shielding, the abberant possesses otherworldly defence in combat, with physical resilience like no other. They use void enhancing abilities to harm creatures in melee while summoning aberrations, such as a beating swipe of a void tentacle.
 
 **Fighting Style: Sword and Board melee and Voidmagic defence & enhancement.**
 
 **Armour: Heavy**
 
-## Mindflayer (Melee/Ranged)
+### Mindflayer (Melee/Ranged)
 The mindflayer endures extensive and torturous psychological marathons to retain in control of their psychic abilities. A mindflayer uses the whispers of the void to manipulate their enemies, driving enemies insane. Telepathic abilities are gifted to those who withstand the inside voices, and can even turn enemies against each other. 
 
 **Fighting Style: One hand melee combat or Voidmagic offense, and Voidmagic utility & support.**
@@ -173,24 +173,24 @@ The mindflayer endures extensive and torturous psychological marathons to retain
 
 ###
 
-# Witherlock
+## Witherlock
 One who calls themself a witherlock is no true one, as they are hunted and banished from society for the taboo nature necromancy associated with wither. While some are evil wishing to bring death to all, others are curious and brave enough to explore beyond the limits. Witherlocks explore death and decay in its fullest, using their necrotic magic to destroy the life of their enemies. Masters of life and death, they are a terrifying foe on the battlefield.
 
-## Skullriser (Ranged)
+### Skullriser (Ranged)
 A skullriser is a witherlock who chooses to focus on summoning and controlling undead. Dark necrotic energies can be directed at corpses to animate it with wither magic, imitating a foul mimicry of life. Skullrisers can enhance their army of undead on the battlefield to fight harder and stronger, and can even heal them using necrotic damage. While primarily masters of undeath, skullrisers can also bring back fallen allies at cost, as death must always pay for life.
 
 **Fighting Style: Necrotic magic offense, support & Utility**
 
 **Armour: Cloth**
 
-## Deathbringer (Melee/Tank)
+### Deathbringer (Melee/Tank)
 Also known as Warriors of Death, or Plague knights, Deathbringers use necromancy to empower their melee combat. Using enhanced weaponry to siphon the life and soul out of an enemy is one tactic employed by this specialisation. Souls can be collected and unleashed in powerful strikes. Deathbringers have uncanny access to wither Defense, conjuring bone shields to withstand physical blows and absorbing the vitality of enemies, but may instead focus on necromantic offense.
 
 **Fighting Style: Sword and Board or Great Weapon melee and necrotic Defense & enhancement**
 
 **Armour: Medium/Heavy**
 
-## Witchhunter (Melee/Ranged)
+### Witchhunter (Melee/Ranged)
 The witchhunter employs forbidden voodoo and witch-like tactics in combat. They fight dirty, and have no mercy. The goal of a witch Hunter is to do as much damage as possible to the life of the enemy. This is seen through various poisons applied to weapons with cunning dexterity. Their arrows are conjured through necromancy, applying withering effects to their targets. They fear no method to hunt, willing to engage in death rituals and voodoo curses that alter their physical self.
 
 **Fighting Style: Ranged Weapon and Dual Wield Melee Combat, Necrotic enhancement & offense**
