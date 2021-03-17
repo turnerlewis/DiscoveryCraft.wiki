@@ -20,7 +20,7 @@ The Overworld has a magic of its own, fuelled by nature. The world has ruins sca
 ## Feymagic
 A distant yet mythical world exists on a faraway plane, called the Feyrealm. There is a unique teaching of magic there, specialising in illusion and masterful manipulation of raw chaotic magic. Feymagic is the study of such magic, but only those worthy of intellect have ever succeeded in trying to acquire this. It is rumoured those who failed have no memory of who they once were. Kingdoms and deities rule the plane in peace. Would contacting these beings result in answers? Only the worthy may know.
 
-## Void Energy
+## Void
 The Void is a creepy, alien place. A plane of existence that drains at the very hope and light of whoever finds themselves upon this realm. These dark depths can be accessed, but achieving this involves breaking the bedrock barrier. Surely it was formed there for a reason? Those bold enough to tackle the void may emerge more powerful than ever if victorious, allowing the corrupting whispers and shadow energies to access the world above through them. Void magic focuses on the consumption of all and the unleashing of unexplainable shadow energy. Corrupting words and aberrant creatures await.
 
 ## Wither
