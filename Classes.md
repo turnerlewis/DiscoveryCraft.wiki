@@ -148,7 +148,7 @@ The hearth drinker uses the energies of the void to siphon the life-force to enh
 ### Necromancer (Ranged)
 The iconic necromancer calls forth to the undead to do their bidding. Life energies are channelled into dead corpses to bring upon an undead army, making this void-sorcerer unreachable in the field of combat. The art of bringing back the dead is a necromancer’s favourite pastime, where they may choose to summon many minions or a colossal being to pour void enhancements into. Be cautious of necromancers, as their cunning extends beyond the grave.
 
-**Void magic offense, enhancement, defense & utility**
+**Fighting Style: Void magic offense, enhancement, defense & utility**
 
 **Armour: Cloth**
 
@@ -162,13 +162,39 @@ Feysages are those that are granted the unique gift of Feymagic from the Feyreal
 ### Fey Ranger (Ranged)
 Fey rangers are expert trackers and survivalists in nature, who use feymagic to enhance their senses. They apply spells to their arrows for unique effects and can dash invisibly. A combination of great intellect and agility is mandatory. They possess knowledge of wildlife and plants beyond the overworld alone, granted by their Feymagic patron. 
 
-**Ranged weapon and fey magic enhancement & utility**
+**Fighting Style: Ranged weapon and fey magic enhancement & utility**
 
 **Armour: Light**
 
 ### Archfey (Ranged)
 The Archfey sources their magical power from the Feyrealm where they grasp immense expertise as a spell caster. They are masters of illusion and the arcane. Fey magic is used to damage and restrain the enemies in combat.
 
-**Feymagic Offense, Utility & Support**
+**Fighting Style: Feymagic Offense, Utility & Support**
 
 **Armour: Cloth**
+
+###
+
+# Voidsorcerer
+Voidsorcerers are a broad term used to describe those who wield the alien magic of the void as their primary weapon against foes. Little to no knowledge exists of what lies in the void. Beyond the bedrock barrier lies a thriving source of void energy waiting to be harvested, however be wary, as what lies beyond may also desire entry to the overworld... The power of void is dark and full of shadow, draining light and happiness from ones soul. This class focuses on voidmagic mastery and otherworldly understanding. In combat they may take a shadowform, enhancing their abilities but leaving them susceptible to madness.
+
+## Shadowlord (Ranged)
+A shadowlord is one who accepts the nature of the void into their very soul, learning to tame and control it within themselves. Such mastery requires the highest discipline, but rewards great power. Shadowlords bring darkness to the battlefield, draining hope from their enemies and blasting them with shadow spells. They can also perform metamorphosis, transforming into an enhanced shadowform capable of mass destruction.
+
+**Fighting Style: Voidmagic Offense, Defence & Enhancement**
+
+**Armour: Cloth**
+
+## Abberant (Tank)
+Abberants are capable warriors of void with mastery over the beings below bedrock. They are incredibly strong, with an army of minions ready to strike. Through alien flesh and immense meat shielding, the abberant possesses otherworldly defence in combat, with physical resilience like no other. They use void enhancing abilities to harm creatures in melee while summoning aberrations, such as a beating swipe of a void tentacle.
+
+**Fighting Style: Sword and Board melee and Voidmagic defence & enhancement.**
+
+**Armour: Heavy**
+
+## Mindflayer (Melee/Ranged)
+The mindflayer endures extensive and torturous psychological marathons to retain in control of their psychic abilities. A mindflayer uses the whispers of the void to manipulate their enemies, driving enemies insane. Telepathic abilities are gifted to those who withstand the inside voices, and can even turn enemies against each other. 
+
+**Fighting Style: One hand melee combat or Voidmagic offense, and Voidmagic utility & support.**
+
+**Armour: Light/Medium**
