@@ -35,6 +35,14 @@ Swords are fairly quick and pack moderate damage and knockback. [Slashing/Pierci
 * Rapier - A lighter and thinner sword, designed for acrobatic combat. (Main) [Piercing]
 * Greatsword - A massive sword with a large shaft, capable of immense damage. [Slashing]
 
+## Waraxe
+
+Waraxes are slower than swords but deal higher damage and knockback. [Slashing]
+
+* Handaxe - A small axe capable of being thrown. (Standard, Thrown)
+* Battleaxe - A versatile weapon of the warrior. (Great, Main)
+* Greataxe - A massive waraxe with much weight. (Great)
+
 ## Dagger
 
 Daggers are very swift and nimble weapons, with low damage per hit, low range and no knockback. (Standard, Thrown) [Piercing]
