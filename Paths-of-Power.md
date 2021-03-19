@@ -15,4 +15,4 @@ Each class has its own path for power. Here is each path for every class.
 
 **Voidsorcerers** take the [Void Path](https://github.com/turnerlewis/DiscoveryCraft/wiki/Void-Path)
 
-**Witherknight** take the [Necrotic Path](https://github.com/turnerlewis/DiscoveryCraft/wiki/Necrotic-Path)
+**Witherlock** take the [Necrotic Path](https://github.com/turnerlewis/DiscoveryCraft/wiki/Necrotic-Path)
